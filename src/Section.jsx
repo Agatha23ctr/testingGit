@@ -13,7 +13,7 @@ function Section(){
                     <h3>Tidewater</h3>
                     <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore minima dolorem voluptatum dignissimos quis ab ipsum voluptatibus quasi quibusdam labore.</p>
                 </div>
-                <p className="skill">React,Vite, Chart,js</p>
+                <p className="skill">React, Chart,js</p>
             </div>
 
 
